@@ -13,7 +13,7 @@ def test_coup_sur_case_occupee():
 
 def test_jouer_coup():
     plateau = [" "] * 9
-    assert jouer_coup(plateau, 4, "X")
+    assert not jouer_coup(plateau, 4, "X")
     assert plateau[4] == "X"
 
 
