@@ -28,8 +28,12 @@ jobs:
       - name: Installer les dependances
         run: python -m pip install -r requirements-dev.txt
 
-      - name: Executer les tests
-        run: python -m pytest -v
+      - name: Tester et mesurer la couverture
+        run: |
+            python-m coverage erase
+            python-m coverage run-m pytest-v
+            python-m coverage report-m
+            python-m coverage xml
 
       - name: Authentifier le workflow
         uses: SonarSource/sonarqube-auth-action@b372e2c2930aadfcc4f4399446da1e12772709ad # v1.2
