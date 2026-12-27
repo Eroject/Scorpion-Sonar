@@ -23,4 +23,5 @@ def test_victoire():
         "O", " ", "O",
         " ", " ", " "
     ]
+    
     assert gagnant(plateau) == "X"
