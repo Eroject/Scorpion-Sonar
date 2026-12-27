@@ -1,0 +1,31 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Tests et couverture
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Outils qualité
+.mypy_cache/
+.ruff_cache/
+
+# Variables secrètes
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
